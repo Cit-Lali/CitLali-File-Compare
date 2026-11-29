@@ -1,5 +1,5 @@
 # CitLali-File-Compare
-A strong file management that can compare difference between files and update files!!!!
+A strong file management that can compare difference between files and update files!!!!🫨👍🩵 <br>
 Windows 上的本機檔案瀏覽與媒體預覽工具。
 
 ## 啟動
