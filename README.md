@@ -1,5 +1,6 @@
 # CitLali-File-Compare
 A strong file management that can compare difference between files and update files!!!!🫨👍🩵 <br>
+
 Windows 上的本機檔案瀏覽與媒體預覽工具。
 
 ## 啟動
@@ -20,7 +21,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe build.py
 ```
 
-單一執行檔位於 `dist/CitLali File Compare.exe`。若已安裝 Inno Setup，可執行
+單一執行檔位於 `https://github.com/Cit-Lali/CitLali-File-Compare/releases`。若已安裝 Inno Setup，可執行
 `.\.venv\Scripts\python.exe build.py --installer` 產生 `dist/CitLali File Compare Setup.exe`，
 或在 EXE 建置完成後用 Inno Setup 開啟 `installer.iss` 編譯。安裝時預設勾選桌面捷徑，
 解除安裝時會移除目前使用者的比對快取。
@@ -46,3 +47,5 @@ py -3.12 -m venv .venv
 將 `app.py` 頂端的 `TEST_MODE` 改成 `True`，再執行 `app.py`。改回 `False` 即可切回正式版。
 
 測試模式會在啟動時自動開啟 `sample_compare/A` 和 `sample_compare/B`。「重設測試資料」可還原原始資料夾結構、文字檔和測試圖片。
+
+Readme目前亂寫的 看看就好!!!!🤪
